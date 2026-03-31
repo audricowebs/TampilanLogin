@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            background-color: #f4f4f4;
+            font-family: Arial, sans-serif;
+        }
+        .login {
+            width: 400px;
+            margin: auto;
+            margin-top: 100px;
+            padding: 30px;  
+            border: 1px solid #ffffff;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+        .login form{
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        .login input {
+            width: 100%;
+            padding: 17px 5px;
+            margin-top: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        .login a {
+            color:#606060d8;
+            text-decoration: underline;
+            margin-top: 15px;
+            margin-bottom: 15px;
+        }
+        .login form button {
+            background-color: #b5b5b5;
+            color: white;
+            padding: 12px 0px;
+            border: none;
+            border-radius: 10px;
+        }
+        .login button {
+            background-color: #ffffff;
+            color: rgb(0, 0, 0);
+            border: 1px solid #b5b5b5;
+            border-radius: 10px;
+            width: 100%;
+            padding: 12px 0px;
+        }
+        body p {
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="login">
+        <h1>Log in</h1>
+        <form>
+            <input type="email" placeholder="   Enter Work Email" required>
+            <input type="password" placeholder="    Enter Password" required>
+            <a>Forgot Your Password?</a>
+            <button>Login</button>
+        </form>
+        <p>or</p>
+        <button><b>Continue with Google</b></button>
+    </div>
+    <p>No account?<a>Sign Up</a></p>
+</body>
+</html>
